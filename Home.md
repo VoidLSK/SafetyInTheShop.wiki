@@ -1,1 +1,1 @@
-Welcome to the SafetyInTheShop wiki!
+Welcome to the Decatur High School Theatre Tech Safety Notes!

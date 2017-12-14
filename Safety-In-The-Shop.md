@@ -74,5 +74,10 @@
    </br>
      With all of the fires, it is best to use only a fire extinguisher! Do not use water on a class B or class C fire!</li>
 </body>
+<style>
+body {
+background-color: blue;
+}
+</style>
 </html>
 

@@ -10,7 +10,7 @@
      <li>Make sure work areas are clean and safe</li>
      <li>Ask if you don't know how to use equiptment and use them for its intended purpose.</li>
      <li>Report all damaged equiptment and do not use it until it is repaired.</li>
-     <li>Do not rempve, alter, or disable any guard or safety devices on any power tool.</li>
+     <li>Do not remove, alter, or disable any guard or safety devices on any power tool.</li>
      <li>Never distract the attention of another staff member when a person is operating equiptment.</li>
      <li>NEVER INDULGE IN HORSEPLAY.</li>
      <li>Report all hazardous and unsafe conditions and work practices.</li>

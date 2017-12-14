@@ -32,8 +32,4 @@
   </br>
   </ol>
 </body>
-<style>
-body {
-}
-</style>
 </html>
